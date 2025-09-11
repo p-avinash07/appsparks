@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AppSparks - History</title>
+</head>
+<body>
+    <h2>📜 Saved Sparks</h2>
+
+    <ul>
+        {% for spark in sparks %}
+        <li>
+            <b>{{ spark.idea }}</b> ({{ spark.language }})<br>
+            <pre>{{ spark.code }}</pre>
+        </li>
+        {% endfor %}
+    </ul>
+
+    <a href="/">⬅ Back to Home</a>
+</body>
+</html>

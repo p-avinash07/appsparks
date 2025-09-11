@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AppSparks</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>⚡ AppSparks</h1>
+    <form method="POST">
+        <label>Describe your idea:</label><br>
+        <textarea name="idea" rows="4" cols="50" required>{{ idea }}</textarea><br><br>
+
+        <label>Select Language:</label>
+        <select name="language">
+            <option value="Python" {% if language=="Python" %}selected{% endif %}>Python</option>
+            <option value="JavaScript" {% if language=="JavaScript" %}selected{% endif %}>JavaScript</option>
+            <option value="HTML" {% if language=="HTML" %}selected{% endif %}>HTML</option>
+        </select><br><br>
+
+        <button type="submit">✨ Spark It!</button>
+    </form>
+
+    {% if code %}
+    <h2>Generated Code:</h2>
+    <pre>{{ code }}</pre>
+    {% endif %}
+
+    <br>
+    <a href="/history">📜 View History</a>
+</body>
+</html>

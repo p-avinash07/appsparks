@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AppSparks - Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        pre {
+            background: #f4f4f4;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: left;
+            overflow-x: auto;
+        }
+        button {
+            margin-top: 10px;
+            padding: 8px 15px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h2>✨ Your Idea: {{ idea }} ({{ language }})</h2>
+
+    <pre id="codeBlock">{{ code }}</pre>
+
+    <button onclick="copyCode()">📋 Copy Code</button>
+    <br><br>
+    <a href="/">Back</a> | <a href="/history">History</a>
+
+    <script>
+        function copyCode() {
+            const codeText = document.getElementById("codeBlock").innerText;
+            navigator.clipboard.writeText(codeText).then(() => {
+                alert("✅ Code copied to clipboard!");
+            }).catch(err => {
+                alert("❌ Failed to copy: " + err);
+            });
+        }
+    </script>
+</body>
+</html>
