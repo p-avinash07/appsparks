@@ -1,77 +1,54 @@
-# ⚡ AppSparks  
+# Pindi Avinash
 
-**AppSparks** is an AI-powered tool that transforms plain English ideas into runnable code instantly.  
-It helps beginners learn faster, developers prototype smarter, and anyone turn imagination into working code.  
+Software Engineer | Full-Stack Developer. Final-year Computer Science undergraduate at Anurag University, Hyderabad.
+Built and deployed a production full-stack web application using Java, Spring Boot, React.js, and MySQL.
+Strong in DSA, OOP, and problem solving with 600+ competitive programming problems solved; currently seeking Software Engineering / Full-Stack Developer opportunities focused on production systems.
 
----
+## Tech Stack
 
-## 🚀 Inspiration  
-We wanted to make coding more accessible for everyone—whether you're a student, hobbyist, or professional.  
-The idea was to break the barrier between natural language and programming.  
+- **Languages:** Java, Python, C, JavaScript
+- **Backend:** Spring Boot, REST APIs, Spring Security
+- **Frontend:** React.js, HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, MySQL, Postman, Vercel, Render
 
----
+## Featured Projects
 
-## ✨ What it does  
-- Converts plain English ideas → runnable code  
-- Supports multiple languages (Python, JavaScript, HTML, etc.)  
-- Saves ideas & generated code in a local database  
-- Lets you revisit your **history of sparks** anytime  
+### [Job Portal Application](https://github.com/p-avinash07/Job_Portal)
+Full-stack job portal for job seekers and recruiters to manage postings and applications end-to-end.
 
----
+- RESTful APIs for authentication, job posting, and application tracking
+- AI-powered resume matching to score candidates against job descriptions
+- AI mock-interview module with real-time feedback
+- Role-based recruiter dashboards for review and shortlisting
+- Automated email notifications for application status updates
 
-## 🛠 How we built it  
-- **Backend**: Python (Flask)  
-- **Database**: SQLite (via SQLAlchemy)  
-- **Frontend**: HTML, CSS (Jinja templates)  
-- **AI**: Google Gemini API (for code generation)  
+### [Scriptoria — AI-Powered Screenwriting Suite](https://github.com/p-avinash07/scriptoria)
+AI co-writing suite that converts story ideas into industry-standard screenplays using a locally hosted LLM.
 
----
+- Persona-based prompting (Director, Writer, Producer) with structured JSON outputs
+- Automatic shot-list generation and emotional-arc visualization
+- Export pipelines to PDF, DOCX, and TXT using ReportLab and python-docx
 
-## 🧩 Challenges we faced  
-- API quota & key management issues  
-- Integrating AI responses cleanly into Flask  
-- Handling multiple languages without errors  
-- Designing a simple but effective UI in limited time  
+### [AppSparks](https://github.com/p-avinash07/appsparks)
+AI tool that transforms plain English descriptions into working code.
 
----
+- Converts user prompts into runnable code quickly
+- Supports rapid prototyping from idea to implementation
 
-## 🎉 Accomplishments  
-- Built a functional **AI-to-Code generator** in < 3 days  
-- Fully working Flask + SQL app with history & persistence  
-- Shifted from OpenAI → Google Gemini successfully  
-- Clean and hackathon-ready submission  
+### [Smart GPA App](https://github.com/p-avinash07/smart-gpa-app)
+Student-friendly Streamlit application to calculate SGPA and CGPA.
 
----
+- Quick SGPA/CGPA calculation workflow
+- Simple interface designed for student use
 
-## 📚 What we learned  
-- How to integrate LLMs (Gemini/OpenAI) into real projects  
-- Building and managing databases with Flask-SQLAlchemy  
-- Structuring hackathon projects for clarity & presentation  
+## Achievements
 
----
+- **CodeChef:** Gold Badge (Problem Solving), Diamond Badge (Daily Streak), 600+ problems solved
+- **HackerRank:** 4-star rating in Python
+- **TCS iON NQT-IT:** 81.81 percentile on Programming/Hands-On Assessment
+- **NPTEL (IIT Madras):** Introduction to Operating Systems certification
 
-## 🔮 What’s next for AppSparks  
-- Add **user authentication** to save personal sparks  
-- Support **more programming languages**  
-- Deploy to the cloud (Render/Heroku) for public access  
-- Enhance UI with modern frontend frameworks  
+## Connect
 
----
-
-## 🏗 Built With  
-- Python  
-- Flask  
-- SQLite  
-- HTML / CSS  
-- Google Gemini API  
-
----
-
-## 🔗 Try it out  
-- 🚀 Local Demo: [http://127.0.0.1:5000](http://127.0.0.1:5000)  
-- 💻 GitHub Repo: [https://github.com/your-username/appsparks](https://github.com/your-username/appsparks)  
-- 🌍 (Optional) Live Hosting Link if deployed  
-
----
-
-✨ Made with love at the **OpenAI Open Model Hackathon** ❤️  
+- LinkedIn: https://www.linkedin.com/in/pindi-avinash-790a6b298/?skipRedirect=true
+- Email: mailto:pindiavinash05@gmail.com
